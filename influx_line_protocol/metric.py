@@ -7,9 +7,12 @@ class Metric(object):
         self.timestamp = None
 
     def with_timestamp(self, timestamp):
+        """TODO: Implement this function"""
         self.timestamp = timestamp
+        return self
 
     def add_tag(self, name, value):
+        """TODO: Implement this function"""
         self.tags[str(name)] = str(value)
 
     def add_value(self, name, value):
